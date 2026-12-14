@@ -8,7 +8,7 @@
   "name": "typescript-basic",
   "version": "1.0.0",
   "description": "타입스크립트 수업용 레포입니다.",
-  "main": "index.js",
+  "main": "src",
   "dependencies": {
     "undici-types": "^8.9.0"
   },

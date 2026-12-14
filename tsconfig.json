@@ -24,7 +24,7 @@
     "moduleDetection": "force", // import/export가 없어도 모든 파일을 모듈로 취급
     //  → 파일끼리 변수 이름이 겹쳐도 에러 안 남
     // ── 4. 편의 ──────────────────────────────────
-    "sourceMap": true, // 에러 위치를 dist/.js가 아닌 src/.ts 줄 번호로 보여 줌
+    "sourceMap": false, // 에러 위치를 dist/.js가 아닌 src/.ts 줄 번호로 보여 줌
     "skipLibCheck": true // node_modules 안 타입 파일 검사 생략 (빌드가 빨라짐)
   }
 }
