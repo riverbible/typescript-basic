@@ -1,0 +1,29 @@
+{
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  },
+  "type": "module",
+  "name": "typescript-basic",
+  "version": "1.0.0",
+  "description": "타입스크립트 수업용 레포입니다.",
+  "main": "index.js",
+  "dependencies": {
+    "undici-types": "^8.9.0"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/riverbible/typescript-basic.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/riverbible/typescript-basic/issues"
+  },
+  "homepage": "https://github.com/riverbible/typescript-basic#readme"
+}

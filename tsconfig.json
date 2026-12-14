@@ -1,0 +1,30 @@
+{
+  // ① 어떤 파일을 컴파일할까?
+  "include": [
+    "src"
+  ], // src 폴더 안의 .ts 파일만 컴파일
+  "compilerOptions": {
+    // ── 1. 파일 위치 ─────────────────────────────
+    "rootDir": "./src", // 원본(.ts)이 있는 곳
+    "outDir": "./dist", // 변환된 .js가 나오는 곳 (src 구조 그대로 복사됨)
+    // ── 2. 모듈 (Node.js 방식) ───────────────────
+    "module": "nodenext", // 최신 Node 규칙대로 import/export 처리
+    //  → package.json "type": "module" 필요
+    //  → import 할 때 "./hello.js"처럼 .js 확장자 필수
+    "target": "esnext", // 최신 JS 문법 그대로 출력 (Node 22+면 OK)
+    "types": [
+      "node"
+    ], // process, console, node:fs 같은 Node 타입 사용
+    //  → npm i -D @types/node 필요
+    // ── 3. 타입 검사 ─────────────────────────────
+    "strict": true, // 엄격 모드: any 추론 금지, null 체크 등 한 번에 켜기
+    "verbatimModuleSyntax": true, // 타입만 가져올 땐 반드시 import type 사용
+    "isolatedModules": true, // 파일 하나씩 변환해도 안전한 코드만 허용 (tsx·Vite와 같은 조건)
+    "noUncheckedSideEffectImports": true, // import "./없는파일.js" 같은 오타도 에러로 잡기
+    "moduleDetection": "force", // import/export가 없어도 모든 파일을 모듈로 취급
+    //  → 파일끼리 변수 이름이 겹쳐도 에러 안 남
+    // ── 4. 편의 ──────────────────────────────────
+    "sourceMap": true, // 에러 위치를 dist/.js가 아닌 src/.ts 줄 번호로 보여 줌
+    "skipLibCheck": true // node_modules 안 타입 파일 검사 생략 (빌드가 빨라짐)
+  }
+}
